@@ -1,0 +1,59 @@
+{
+    // 任務設定檔格式版本（固定為 2.0.0，不要修改）
+    "version": "2.0.0",
+
+    // 任務清單（可定義多個編譯或自動化指令）
+    "tasks": [
+        {
+            // 執行環境類型：shell 代表透過終端機（如 PowerShell / cmd）執行指令
+            "type": "shell",
+
+            // 任務名稱：必須與 .vscode/launch.json 中的 "preLaunchTask" 一字不差
+            "label": "C: gcc build active file",
+
+            // 要執行的主程式：呼叫已加入環境變數的 GCC 編譯器
+            "command": "gcc",
+
+            // 傳遞給 gcc 的編譯參數（相當於在終端機依序打在 gcc 後面的文字）
+            "args": [
+                // 讓編譯錯誤與警告在終端機顯示彩色字體，方便快速閱讀
+                "-fdiagnostics-color=always",
+
+                // 產生除錯資訊（Debug symbols）：「絕對不能刪」，否則 GDB 除錯器無法設中斷點與看變數
+                "-g",
+
+                // 開啟常用編譯警告（例如：變數宣告了卻沒用到、if 裡把 == 寫成 =）
+                "-Wall",
+
+                // 開啟更嚴格的額外警告，從第一天養成寫出乾淨程式碼的習慣
+                "-Wextra",
+
+                // 指定要編譯的來源檔：${file} 代表目前正在編輯的 .c 檔案
+                "${file}",
+
+                // 指定輸出檔名參數（output）
+                "-o",
+
+                // 輸出的執行檔路徑與名稱：放在同一個資料夾，檔名與 .c 相同但副檔名改為 .exe
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+
+            // 執行編譯指令時的工作目錄（預設為目前檔案所在的資料夾）
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+
+            // 問題比對器：讓 VS Code 看懂 GCC 的錯誤格式，並自動轉成紅色波浪線與下方「問題」清單
+            "problemMatcher": ["$gcc"],
+
+            // 任務群組設定
+            "group": {
+                // 歸類為「建置（build）」任務
+                "kind": "build",
+
+                // 設為預設建置任務：按快捷鍵 Ctrl + Shift + B 就能直接只編譯、不執行
+                "isDefault": true
+            }
+        }
+    ]
+}

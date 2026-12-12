@@ -1,0 +1,64 @@
+{
+    // 設定檔格式版本（固定為 0.2.0，不要修改）
+    "version": "0.2.0",
+
+    // 除錯組態清單（可放多組設定，按 F5 時會依此執行）
+    "configurations": [
+        {
+            // 組態名稱：會顯示在 VS Code 左側「執行與偵錯」的下拉選單中
+            "name": "C: gcc build and debug active file",
+
+            // 除錯器類型：cppdbg 代表使用微軟 C/C++ 擴充套件的除錯引擎
+            "type": "cppdbg",
+
+            // 啟動模式：launch 代表「由 VS Code 啟動程式並除錯」
+            // （另一種常見值是 attach，代表附加到已經在執行中的程式）
+            "request": "launch",
+
+            // 要執行的目標程式路徑：
+            // ${fileDirname}            = 目前開啟檔案所在的資料夾路徑
+            // ${fileBasenameNoExtension} = 目前開啟檔案的檔名（不含 .c 副檔名）
+            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+
+            // 命令列參數（單元六教 argc / argv 時會用到，例如填入 ["10", "+", "20"]）
+            "args": [],
+
+            // 是否在進入 main() 第一行時自動暫停：
+            // false = 執行到你設的紅點中斷點才停；true = 一進 main() 就先停住
+            "stopAtEntry": false,
+
+            // 程式執行時的工作目錄（影響讀寫檔案時的相對路徑，預設為程式碼所在資料夾）
+            "cwd": "${fileDirname}",
+
+            // 執行時要額外注入的環境變數（初學階段留空即可）
+            "environment": [],
+
+            // 是否另開外部黑色命令提示字元視窗：
+            // false = 直接使用 VS Code 下方內建終端機（推薦，執行完不會閃退）
+            "externalConsole": false,
+
+            // 底層除錯器引擎模式：Windows + MinGW 環境固定使用 gdb
+            "MIMode": "gdb",
+
+            /* 
+             * GDB 除錯器的實際路徑
+             * 注意：如果你的 MSYS2 不是裝在預設的 C:\msys64，請修改這裡的路徑
+             * 路徑中的反斜線必須寫成兩個 "\\" 作為跳脫字元
+             */
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+
+            // 傳給 GDB 的初始化指令：開啟 pretty-printing 讓陣列、字串在除錯視窗更易讀
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+
+            // 啟動除錯前「自動先執行的編譯任務」
+            // 這裡的名稱必須與 .vscode/tasks.json 裡的 "label" 一字不差
+            "preLaunchTask": "C: gcc build active file"
+        }
+    ]
+}
