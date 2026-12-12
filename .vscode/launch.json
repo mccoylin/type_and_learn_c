@@ -42,10 +42,10 @@
 
             /* 
              * GDB 除錯器的實際路徑
-             * 注意：如果你的 MSYS2 不是裝在預設的 C:\msys64，請修改這裡的路徑
+             * 注意：如果你的 CodeBlocks 不是裝在預設的 C:\Program Files\CodeBlocks，請修改這裡的路徑
              * 路徑中的反斜線必須寫成兩個 "\\" 作為跳脫字元
              */
-            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+            "miDebuggerPath": "C:\\Program Files\\CodeBlocks\\MinGW\\bin\\gdb.exe",
 
             // 傳給 GDB 的初始化指令：開啟 pretty-printing 讓陣列、字串在除錯視窗更易讀
             "setupCommands": [
