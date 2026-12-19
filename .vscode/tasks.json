@@ -34,9 +34,23 @@
                 // 指定輸出檔名參數（output）
                 "-o",
 
-                // 輸出的執行檔路徑與名稱：放在同一個資料夾，檔名與 .c 相同但副檔名改為 .exe
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                // 輸出的執行檔路徑與名稱（預設為 Linux / macOS 格式，無副檔名；Windows 由下方 "windows" 區塊覆寫為 .exe）
+                "${fileDirname}/${fileBasenameNoExtension}"
             ],
+
+            // Windows 平台專屬設定：輸出路徑使用反斜線並加上 .exe 副檔名
+            // （註：VS Code 平台覆寫會完整取代 args 陣列，因此需保留所有編譯參數）
+            "windows": {
+                "args": [
+                    "-fdiagnostics-color=always",
+                    "-g",
+                    "-Wall",
+                    "-Wextra",
+                    "${file}",
+                    "-o",
+                    "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                ]
+            },
 
             // 執行編譯指令時的工作目錄（預設為目前檔案所在的資料夾）
             "options": {

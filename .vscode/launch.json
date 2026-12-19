@@ -15,10 +15,10 @@
             // （另一種常見值是 attach，代表附加到已經在執行中的程式）
             "request": "launch",
 
-            // 要執行的目標程式路徑：
-            // ${fileDirname}            = 目前開啟檔案所在的資料夾路徑
+            // 要執行的目標程式路徑（預設為 Linux / macOS 格式，Windows 由下方 "windows" 區塊覆寫）：
+            // ${fileDirname}             = 目前開啟檔案所在的資料夾路徑
             // ${fileBasenameNoExtension} = 目前開啟檔案的檔名（不含 .c 副檔名）
-            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
 
             // 命令列參數（單元六教 argc / argv 時會用到，例如填入 ["10", "+", "20"]）
             "args": [],
@@ -37,15 +37,26 @@
             // false = 直接使用 VS Code 下方內建終端機（推薦，執行完不會閃退）
             "externalConsole": false,
 
-            // 底層除錯器引擎模式：Windows + MinGW 環境固定使用 gdb
+            // 底層除錯器引擎模式：Windows (MinGW) 與 Linux 皆使用 gdb
             "MIMode": "gdb",
 
-            /* 
-             * GDB 除錯器的實際路徑
-             * 注意：如果你的 CodeBlocks 不是裝在預設的 C:\Program Files\CodeBlocks，請修改這裡的路徑
-             * 路徑中的反斜線必須寫成兩個 "\\" 作為跳脫字元
+            /*
+             * 平台專屬設定（VS Code 會依作業系統自動套用對應區塊）
              */
-            "miDebuggerPath": "C:\\Program Files\\CodeBlocks\\MinGW\\bin\\gdb.exe",
+            "windows": {
+                "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                /*
+                 * GDB 除錯器的實際路徑
+                 * 注意：如果你的 CodeBlocks 不是裝在預設的 C:\Program Files\CodeBlocks，請修改這裡的路徑
+                 * 路徑中的反斜線必須寫成兩個 "\\" 作為跳脫字元
+                 */
+                "miDebuggerPath": "C:\\Program Files\\CodeBlocks\\MinGW\\bin\\gdb.exe"
+            },
+
+            "linux": {
+                "program": "${fileDirname}/${fileBasenameNoExtension}",
+                "miDebuggerPath": "/usr/bin/gdb"
+            },
 
             // 傳給 GDB 的初始化指令：開啟 pretty-printing 讓陣列、字串在除錯視窗更易讀
             "setupCommands": [
