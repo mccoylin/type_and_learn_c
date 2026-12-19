@@ -7,12 +7,18 @@
      * 如果你想在「自己的 VS Code」手動開關這些設定（做法二）：
      * 1. 按 Ctrl + ,（macOS 為 Cmd + ,）開啟 Settings（設定）
      * 2. 在搜尋欄輸入以下任一設定名稱，勾選（開啟）或取消勾選（關閉）：
-     *    - geminicodeassist.inlineSuggestions.enableAuto
-     *    - geminicodeassist.inlineSuggestions.nextEditPredictions
-     *    - geminicodeassist.displayInlineContextHint
-     * （註：未安裝 Gemini Code Assist 時，這些設定會被忽略且不會報錯。）
+     *    - Gemini Code Assist：
+     *      - geminicodeassist.inlineSuggestions.enableAuto
+     *      - geminicodeassist.inlineSuggestions.nextEditPredictions
+     *      - geminicodeassist.displayInlineContextHint
+     *    - GitHub Copilot：
+     *      - github.copilot.enable（可將 "*" 設為 false 關閉所有語言行內補全）
+     *      - github.copilot.nextEditSuggestions.enabled
+     * （小提示：若使用其他 AI 補全套件，也可將 editor.inlineSuggest.enabled 設為 false 一次關閉所有行內建議。）
+     * （註：未安裝對應套件時，這些設定會被忽略且不會報錯。）
      */
 
+    // ===== Gemini Code Assist =====
     // 關閉 Gemini Code Assist 打字時的自動行內補全（灰色 Ghost Text）
     "geminicodeassist.inlineSuggestions.enableAuto": false,
 
@@ -20,5 +26,14 @@
     "geminicodeassist.inlineSuggestions.nextEditPredictions": false,
 
     // 隱藏編輯器內的行內提示字樣（讓畫面更專注）
-    "geminicodeassist.displayInlineContextHint": false
+    "geminicodeassist.displayInlineContextHint": false,
+
+    // ===== GitHub Copilot =====
+    // 關閉所有語言的 Copilot 自動行內補全（不影響側邊欄 Copilot Chat）
+    "github.copilot.enable": {
+        "*": false
+    },
+
+    // 關閉 Copilot 的 Next Edit Suggestions（預測下一次編輯位置）
+    "github.copilot.nextEditSuggestions.enabled": false
 }
