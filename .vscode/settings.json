@@ -1,0 +1,24 @@
+{
+    /*
+     * 本專案預設關閉 AI 自動行內補全，保留「自己手打建立肌肉記憶」的練習體驗。
+     * 關閉後側邊欄 Chat 仍可正常使用（用來問觀念、翻譯錯誤訊息）；
+     * 若想手動觸發一次補全，仍可按快捷鍵（預設通常為 Ctrl + Enter）。
+     *
+     * 如果你想在「自己的 VS Code」手動開關這些設定（做法二）：
+     * 1. 按 Ctrl + ,（macOS 為 Cmd + ,）開啟 Settings（設定）
+     * 2. 在搜尋欄輸入以下任一設定名稱，勾選（開啟）或取消勾選（關閉）：
+     *    - geminicodeassist.inlineSuggestions.enableAuto
+     *    - geminicodeassist.inlineSuggestions.nextEditPredictions
+     *    - geminicodeassist.displayInlineContextHint
+     * （註：未安裝 Gemini Code Assist 時，這些設定會被忽略且不會報錯。）
+     */
+
+    // 關閉 Gemini Code Assist 打字時的自動行內補全（灰色 Ghost Text）
+    "geminicodeassist.inlineSuggestions.enableAuto": false,
+
+    // 關閉預測下一次編輯位置的自動提示
+    "geminicodeassist.inlineSuggestions.nextEditPredictions": false,
+
+    // 隱藏編輯器內的行內提示字樣（讓畫面更專注）
+    "geminicodeassist.displayInlineContextHint": false
+}
