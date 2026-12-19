@@ -1,12 +1,13 @@
-/* Average values in an array */
+/* Listing 7-2: Average values in an array（計算陣列數值的平均值） */
 
 #include <stdio.h>
-#include <conio.h>
 #include <stdlib.h>
 #include <time.h>
 
+// TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 #define SIZE 14
 long data[SIZE];
+// ▲▲▲ End of input（輸入結束） ▲▲▲
 
 
 void clrscr(void)
@@ -32,28 +33,36 @@ int Pause(void)
 }
 
 
-main()
+int main(void)
 {
-  int i;
-  long total = 0, average;
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    int i;
+    long total = 0, average;
 
-  clrscr();
-  randomize();
-  for (i = 0; i < SIZE; i++)
-    data[i] = rand();
+    clrscr();
+    srand((unsigned int)time(NULL)); /* seed random generator（設定亂數種子） */
+    for (i = 0; i < SIZE; i++)
+    {
+        data[i] = rand();
+    }
 
-  printf("\nArray of values:\n\n");
-  for (i = 0; i < SIZE; i++)
-    printf("%2d: %ld\n", i, data[i]);
+    printf("\nArray of values:\n\n");
+    for (i = 0; i < SIZE; i++)
+    {
+        printf("%2d: %ld\n", i, data[i]);
+    }
 
-  for (i = 0; i < SIZE; i++)
-    total += data[i];
-  average = total / SIZE;
+    for (i = 0; i < SIZE; i++)
+    {
+        total += data[i];
+    }
+    average = total / SIZE;
+    // ▲▲▲ End of input（輸入結束） ▲▲▲
 
-  printf("\nTotal ............. %ld\n", total);
-  printf("Number of values .. %d\n", SIZE);
-  printf("Average value ..... %ld\n", average);
+    printf("\nTotal ............. %ld\n", total);
+    printf("Number of values .. %d\n", SIZE);
+    printf("Average value ..... %ld\n", average);
 
-  Pause();
-  return 0;
+    Pause();  /* Wait for Enter key（等待按下 Enter 鍵） */
+    return 0; /* "no errors detected"（回傳 0 代表程式正常結束） */
 }
