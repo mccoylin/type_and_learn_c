@@ -1,0 +1,28 @@
+# 忽略所有無副檔名檔案（主要用於排除 Linux / macOS 編譯出的 C 執行檔）
+# 注意：VS Code / Git 設定檔與一般原始碼、文件都有副檔名，會由下方 !*.* 保留
+*
+!*/
+!*.*
+
+# 保留常見無副檔名專案檔案
+!Makefile
+!LICENSE
+
+# Windows / macOS 執行檔與編譯中介檔（放在 !*.* 之後才能正確排除）
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dll
+*.dylib
+*.pdb
+*.dSYM/
+
+# 作業系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
