@@ -1,4 +1,4 @@
-/* Variables */
+/* Listing 4-1: Variables（變數） */
 
 #include <stdio.h>
 #include <stdlib.h>

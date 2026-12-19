@@ -1,4 +1,4 @@
-/* C shell */
+/* Listing 3-1: C shell（C 語言程式外殼範本） */
 
 #include <stdio.h>
 #include <stdlib.h>

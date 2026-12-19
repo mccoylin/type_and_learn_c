@@ -1,4 +1,4 @@
-/* Literal Constants */
+/* Listing 4-2: Literal Constants（字面常數） */
 
 #include <stdio.h>
 #include <stdlib.h>

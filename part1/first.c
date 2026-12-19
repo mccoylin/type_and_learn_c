@@ -1,4 +1,4 @@
-/* Your first C program（你的第一個 C 程式） */
+/* Listing 1-1: Your first C program（你的第一個 C 程式） */
 
 #include <stdio.h>
 #include <stdlib.h>

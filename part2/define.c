@@ -1,4 +1,4 @@
-/* Symbolic constants */
+/* Listing 4-3: Symbolic constants（符號常數） */
 
 #include <stdio.h>
 #include <stdlib.h>

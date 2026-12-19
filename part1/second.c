@@ -1,4 +1,4 @@
-/* Your second C program */
+/* Listing 1-2: Your second C program（你的第二個 C 程式） */
 
 #include <stdio.h>
 #include <stdlib.h>
