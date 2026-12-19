@@ -4,8 +4,8 @@
 #include <stdlib.h>
 
 
-// ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
-typedef enum Months 
+// TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+enum Months 
 {   
     Jan, Feb, Mar, Apr, May, Jun, 
     Jul, Aug, Sep, Oct, Nov, Dec
@@ -38,7 +38,7 @@ int Pause(void)
 
 int main(void)
 {
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     enum Months month;
     int day;
     int year;
