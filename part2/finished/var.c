@@ -31,7 +31,7 @@ int main(void)
 {
     clrscr();
 
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     int count = 1234;
     float pi = 3.14159f;
     char c = 'Q';

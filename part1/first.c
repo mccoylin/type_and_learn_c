@@ -32,7 +32,7 @@ int main(void)
 {
     char name[80] = ""; /* A place to hold input（用來存放輸入字串的陣列） */
 
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 
     // ▲▲▲ End of input（輸入結束） ▲▲▲
 

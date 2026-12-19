@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 
-// ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+// TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 const int Max = 100;
 const float Pi = 3.14159f;
 // ▲▲▲ End of input（輸入結束） ▲▲▲
@@ -35,7 +35,7 @@ int Pause(void)
 
 int main(void)
 {
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     int count;
     count = Max;
     // ▲▲▲ End of input（輸入結束） ▲▲▲

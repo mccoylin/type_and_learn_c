@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 
-// ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+// TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 #define MAX 100
 #define PI 3.14159
 #define MYNAME "Tom"
@@ -37,7 +37,7 @@ int Pause(void)
 
 int main(void)
 {
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     int count;
     count = MAX;
     // ▲▲▲ End of input（輸入結束） ▲▲▲

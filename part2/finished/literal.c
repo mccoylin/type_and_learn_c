@@ -32,7 +32,7 @@ int main(void)
     clrscr();
 
     const char *char3 = "\u00B1";  // CP437 0xF1 == '±'
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     int int1, int2;
     long long1, long2;
     float float1, float2;

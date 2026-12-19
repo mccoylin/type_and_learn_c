@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 
-// ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+// TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 
 // ▲▲▲ End of input（輸入結束） ▲▲▲
 
@@ -34,7 +34,7 @@ int Pause(void)
 
 int main(void)
 {
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
 
     // ▲▲▲ End of input（輸入結束） ▲▲▲
 

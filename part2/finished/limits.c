@@ -38,7 +38,7 @@ int main(void)
 {
     clrscr();
 
-    // ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
+    // TODO: ▼▼▼ Please type the following code here（請在此處輸入以下程式碼） ▼▼▼
     puts("C Data Types and Sizes\n");
     puts("=================================================================");
     puts("Type            Size                Minimum  Maximum");
