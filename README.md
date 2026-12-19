@@ -18,12 +18,14 @@
 
 ## 特色與改編
 
-1. **手打建立肌肉記憶**：每個單元皆提供含 `/* TODO */` 標記的 `starter/` 半成品與 `template/shell.c` 實驗外殼，專注輸入核心語法，先看懂結果再拆解原理。
+1. **手打建立肌肉記憶**：每個單元皆提供含 `// TODO ` 標記的半成品與 `shell.c` 實驗外殼，專注輸入核心語法，先看懂結果再拆解原理。
 2. **全面採用現代標準 C（C11/C17）**：
    * 副檔名統一為 `.c`，編譯預設開啟 `-Wall -Wextra` 嚴格警告。
    * 移除過時且危險的 `gets()` 與非標準 `<conio.h>`，全面改用安全的 `fgets()` 與跨平台輔助函式。
 3. **開箱即用的 VS Code 除錯環境**：本倉庫已預先配置 `.vscode/tasks.json` 與 `.vscode/launch.json`， `git clone` 後直接按 `F5` 即可編譯並啟動 GDB 除錯器。
-4. **Git 與 AI 融入日常**：每個練習完成即進行 `git commit`，並遵循課堂「AI 輔助三不原則」（不直接要完整解答、不盲目複製、不跳過除錯器），將 AI 作為錯誤翻譯機與 Code Reviewer。
+4. **Git 與 AI 融入日常**：
+   * 每個練習完成即進行 `git commit`，並遵循課堂「AI 輔助三不原則」（不直接要完整解答、不盲目複製、不跳過除錯器），將 AI 作為錯誤翻譯機與 Code Reviewer。
+   * **預設關閉 AI 自動行內補全**：`.vscode/settings.json` 已預先關閉 Gemini Code Assist 與 GitHub Copilot 的自動行內補全，保留「自己手打建立肌肉記憶」的練習體驗。
 
 ---
 
