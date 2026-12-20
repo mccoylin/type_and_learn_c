@@ -26,3 +26,6 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# CMake 建置目錄
+build/
