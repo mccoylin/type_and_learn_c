@@ -34,3 +34,7 @@ part3_enable_c11_warnings(dirfn)
 add_executable(fileio fileio.c)
 target_link_libraries(fileio PRIVATE part3_common)
 part3_enable_c11_warnings(fileio)
+
+add_executable(char char.c)
+target_link_libraries(char PRIVATE part3_common)
+part3_enable_c11_warnings(char)
