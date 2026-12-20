@@ -35,6 +35,10 @@ add_executable(sortdemo sortdemo.c qsort.c)
 target_link_libraries(sortdemo PRIVATE common)
 enable_c11_warnings(sortdemo)
 
+add_executable(main main.c)
+target_link_libraries(main PRIVATE common)
+enable_c11_warnings(main)
+
 # Standalone programs with their own Pause() / clrscr()（自帶 Pause() / clrscr() 的單檔練習）
 # Do NOT link common here to avoid multiple definition errors（不連結 common，避免重複定義）
 foreach(name IN ITEMS
