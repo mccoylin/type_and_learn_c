@@ -35,5 +35,10 @@
     },
 
     // 關閉 Copilot 的 Next Edit Suggestions（預測下一次編輯位置）
-    "github.copilot.nextEditSuggestions.enabled": false
+    "github.copilot.nextEditSuggestions.enabled": false,
+
+    // ===== CMake Tools =====
+    // 專案根目錄沒有 CMakeLists.txt，指定 CMake 專案來源目錄，讓開啟整個 repo 時也能自動偵測並顯示側邊欄
+    // 若想改建置其他子目錄（例如 part2/sortdemo），可直接修改這行路徑
+    "cmake.sourceDirectory": "${workspaceFolder}/part2/finished"
 }
